@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+.venv/
+.aws/
+.agents/
+.codex/
+__pycache__/
+.ipynb_checkpoints/

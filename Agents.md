@@ -33,3 +33,7 @@ I am learning LangChain, not simply outsourcing development.
 Explain the purpose of important classes, methods and architectural decisions. Help me understand what I am implementing.
 
 Maintain a README containing setup instructions, important concepts, resolved issues and execution commands.
+
+## GitHub
+
+Use GitHub username `rafnaz` and origin `https://github.com/rafnaz/LangChain-Crash_Course.git` for this project. Use these defaults without asking again. From the project root, use `git --git-dir=.gitrepo/.git --work-tree=.` when the metadata is in .gitrepo/.git. Verify the remote before pushing.
